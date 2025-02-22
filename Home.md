@@ -19,8 +19,9 @@ Auto Recruit to jump to the outside of your houses, and this can guarantee that 
 <tr> <td>Western Skyrim</td> <td>Snowmelt Suite</td> <td>3000 🟡</td> <td>Free via <a href="https://en.uesp.net/wiki/Online:Room_to_Spare">Room to Spare</a></td> </tr>
 
 <tr> <th colspan=4>Apartments</th></tr>
+<tr> <td>Alik'r Desert</td> <td>Sisters of the Sands Apartment</td> <td>12,000 🟡</td> <td></td> </tr>
 <tr> <td>Deshaan</td> <td>Flaming Nix Deluxe Garret</td> <td>13,000 🟡</td> <td></td> </tr>
-<tr> <td>Sentinel</td> <td>Sisters of the Sands Apartment</td> <td>12,000 🟡</td> <td></td> </tr>
+<tr> <td></td> <td></td> <td> 🟡</td> <td></td> </tr>
 </table>
 <!--
 <tr> <td></td> <td></td> <td> 🟡</td> <td></td> </tr>
