@@ -51,3 +51,9 @@ Find Auto Recruit in the Controls section. These are my keyboard choices - choos
 * Paste Mora's Whispers Ad: INSERT (this manually posts the recruitment message - useful if for some reason it didn't happen automatically, or you decide to jump to a zone manually)
 * Start porting: PAGE UP (Starts a recruitment run, porting to the first zone. You can cheat the system a little by posting to your current zone manually first!)
 * Stop porting: PAGE DOWN (Stops any current porting animation, and stops any automatic retry - useful if you want to deal with an application mid-run)
+
+# Doing a "World Tour"
+
+* Check in the Seekers Journal that there haven't been any tours started in the last 2 hours
+* Post a "🕛WT" entry in the Journal - this declares that you're starting a run. You'll edit this later with the results!
+To be continued...
