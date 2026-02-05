@@ -6,7 +6,7 @@ Greetings, Seeker Acolyte! Consult the "How to seek" thread on our Discord for r
 
 We use [Auto Recruit](https://www.esoui.com/downloads/info2571-AutoRecruit.html) to... automate recruiting! Search for it on Minion or unzip it into your Add-Ons directory as usual.
 
-## Settings (as of version 3.2.1)
+## Auto Recruit Settings (as of version 3.2.1)
 
 (Note: upcoming version 3.3.0 will change the Settings quite a bit!)
 
@@ -43,3 +43,11 @@ We don't use this - set Enabled to OFF
 * Welcome Message: copy from Discord!
 * Recruitment message cooldown: 0 (always post a recruitment message when you accept an application)
 * Welcome Message zone cooldown: 60 (minutes - we actually wait 120 minutes before doing a new recruitment run)
+
+## Auto Recruit Controls
+
+Find Auto Recruit in the Controls section. These are my keyboard choices - choose what suits you!
+
+* Paste Mora's Whispers Ad: INSERT (this manually posts the recruitment message - useful if for some reason it didn't happen automatically, or you decide to jump to a zone manually)
+* Start porting: PAGE UP (Starts a recruitment run, porting to the first zone. You can cheat the system a little by posting to your current zone manually first!)
+* Stop porting: PAGE DOWN (Stops any current porting animation, and stops any automatic retry - useful if you want to deal with an application mid-run)
