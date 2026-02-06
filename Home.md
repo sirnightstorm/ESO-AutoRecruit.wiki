@@ -1,7 +1,7 @@
 Welcome to the ESO-AutoRecruit wiki!
 
 # Houses
-Auto Recruit to jump to the outside of your houses, and this can guarantee that you jump to nearly all the game's public zones in your Auto Port. There are houses available for gold in most zones, listed below in order of increasing cost / requirements
+Auto Recruit can jump to the outside of your player houses, and this can guarantee that you jump to nearly all the game's public zones in your Auto Port. There are houses available for gold in most zones, listed below in order of increasing cost / requirements
 
 <table border width="100%">
 <tr> <th>Zone</th> <th>House</th> <th>Price</th> <th>Purchase requirements</th> </tr>
